@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2256-minimum-average-difference](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2256-minimum-average-difference) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2540-minimum-common-value) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/0238-product-of-array-except-self) |
+| [2256-minimum-average-difference](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2256-minimum-average-difference) |
 ## Enumeration
 |  |
 | ------- |
