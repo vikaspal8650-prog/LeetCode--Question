@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3471-find-the-largest-almost-missing-integer](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3875-construct-uniform-parity-array-i) |
 ## Math
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
