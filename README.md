@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3908-valid-digit-number) |
 ## Sorting
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
