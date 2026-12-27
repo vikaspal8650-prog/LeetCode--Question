@@ -6,12 +6,12 @@ class Solution {
         help[bulbs.get(i)]++;
 
       } 
-      for(int i=0;i< help.length;i++){
-        if(help[i]%2 != 0 && help[i] !=0)
+      for(int i=1;i< help.length;i++){
+        if(help[i]%2 != 0 )
         list.add(i);
 
       }
-      Collections.sort(list);
+     // Collections.sort(list);
       return list;
     }
 }
