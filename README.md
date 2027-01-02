@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/1796-second-largest-digit-in-a-string) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2295-replace-elements-in-an-array](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2295-replace-elements-in-an-array) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/0443-string-compression) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/1844-replace-all-digits-with-characters) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vikaspal8650-prog/LeetCode--Question/tree/master/2124-check-if-all-as-appears-before-all-bs) |
